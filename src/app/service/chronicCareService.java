@@ -4,11 +4,9 @@ import app.ds.CustomPriorityQueue;
 import app.model.FollowUpTask;
 import java.time.LocalDate;
 
-/** Kronik hasta takip görevlerini öncelik sırasına göre tutar. Klinik karar vermez. */
 public class ChronicCareService {
     private final CustomPriorityQueue<FollowUpTask> tasks = new CustomPriorityQueue<>();
 
-    /** Yeni takip görevi ekler. Öncelik 5 en yüksek; eşitse erken tarih önce gelir. */
     public void schedule(String id, String description, int priority, LocalDate due) {
         if (id == null || id.isBlank()) {
             throw new IllegalArgumentException("Hasta numarası boş olamaz.");
@@ -25,12 +23,10 @@ public class ChronicCareService {
         tasks.add(new FollowUpTask(id, description, priority, due));
     }
 
-    /** Sıradaki görevi kuyruktan çıkarır; kuyruk boşsa null döner. */
     public FollowUpTask nextTask() {
         return tasks.poll();
     }
 
-    /** Sıradaki görevi çıkarmadan gösterir; kuyruk boşsa null döner. */
     public FollowUpTask peekTask() {
         return tasks.peek();
     }
