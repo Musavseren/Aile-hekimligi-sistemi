@@ -1,0 +1,2 @@
+# Görev 1 – Model ve özel veri yapıları
+Sadece app.model ve app.ds dosyaları sizde. Sınıf/metot imzalarını ekip onayı olmadan değiştirmeyin. Test: HashMap çakışma/güncelleme/silme; LinkedList ekleme/sıralama; Queue FIFO; PriorityQueue öncelik. Java Collections kullanmadan kendi yapınızı açıklayın.
