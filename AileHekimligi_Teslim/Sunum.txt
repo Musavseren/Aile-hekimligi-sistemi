@@ -1,0 +1,26 @@
+4. KONUŞMACI | SWING ARAYÜZÜ
+
+“Projenin arayüzünü Java Swing ile geliştirdik. Main sınıfında invokeLater kullanarak pencereyi Swing'in arayüz iş parçacığında açıyoruz. Ana penceremiz MainFrame, JFrame sınıfından türetiliyor.
+
+Soldaki menüden beş ekran arasında geçiş yapıyoruz. Genel bakış ekranındaki sayılar ve tablolar servislerin tuttuğu verilerden geliyor. Hastalar ekranında kayıt ekleyip arama yapabiliyoruz. Bir hasta seçip reçete oluşturalım.”
+
+[Hastalar ekranında 1001'i seç. Reçete oluştur düğmesine bas. İlaç alanına Demo D, doz alanına örnek doz yaz.]
+
+“Bilgileri JDialog ile açılan formdan alıyoruz. Reçeteyi HealthCenterService oluşturuyor. Sonucu JTable üzerinde gösteriyoruz. Şimdi bu reçeteyi eczaneye kabul ediyorum.”
+
+[Seçileni eczaneye kabul et düğmesine bas. Eczane sırasındaki iki kodu göster.]
+
+“Benim oluşturduğum reçete ikinci sıraya geçti. Sıradakini teslim et dediğimde ilk kabul edilen reçete çıkıyor. Böylece FIFO mantığını ekranda görüyoruz.”
+
+[Kronik takip ekranına geç.]
+
+“Burada öncelik değeri en yüksek görev ilk sırada. İki görevin önceliği eşit olduğu için tarihi erken olan üstte. Listeyi görüntülemek görevleri silmiyor. İlk görevi tamamla düğmesine bastığımda ilk görev kuyruktan çıkıyor.”
+
+“İşlemlerin ardından tabloları güncelliyoruz. Böylece hasta kaydından ilaç teslimine ve kronik takibe kadar bütün süreci tek pencereden yönetiyoruz. Dinlediğiniz için teşekkür ederiz.”
+
+EKİP İÇİN HATIRLATMA
+
+• Hasta ve reçete aramaları birbirinden bağımsızdır.
+• Aynı reçete ikinci kez eczane sırasına alınamaz.
+• Öncelik 1 ile 5 arasında seçilebilir. Tarih alanı değiştirilebilir.
+• Örnek kayıtlar açılışta hazırdır. Her oturumun kayıtları bellekte tutulur.
