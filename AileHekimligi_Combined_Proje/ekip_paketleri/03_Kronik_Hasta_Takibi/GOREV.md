@@ -1,0 +1,2 @@
+# Görev 3 – Kronik hasta takip
+Sadece ChronicCareService sizde. Sabit API: schedule(id,description,priority,dueDate), nextTask, peekTask, hasTasks. Öncelik 5 en yüksek; eşit öncelikte erken tarih önce. Test: boş kuyruk, sıralama, geçersiz öncelik. Bu modül teşhis/klinik risk kararı vermez.

@@ -1,0 +1,2 @@
+# Görev 2 – Dijital reçete ve eczane
+Sadece HealthCenterService ve PharmacyService sizde. Sabit API: addPatient, findPatient, addPharmacy, findPharmacy, createPrescription, findPrescription, getPrescriptionHistory; acceptPrescription, deliverNext. Test: hasta yok, yinelenen kod, geçersiz kod, teslim sonrası tekrar.

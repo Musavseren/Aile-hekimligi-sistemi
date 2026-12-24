@@ -1,0 +1,2 @@
+# Görev 4 – Swing ve entegrasyon
+Sadece Main.java ve MainFrame.java sizde. Diğer servislerin public API’lerini kullanın; model ve servis dosyalarını değiştirmeyin. Test: uygulama açılışı, demo verisi, reçete oluşturma, eczane kabul/teslim ve takip görevi uçtan uca.
